@@ -7,4 +7,3 @@ __pycache__/
 .streamlit/secrets.toml
 analysis_outputs/
 marketing_data.csv
-Cleaned Data/
